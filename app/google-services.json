@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "886455838440",
+    "project_id": "ari-s-casino",
+    "storage_bucket": "ari-s-casino.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886455838440:android:0fc2a5eb96070b654c4b5d",
+        "android_client_info": {
+          "package_name": "com.example.ariscasino"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoS6pKJCCHtulaQSw7A958xAIOrvKiMF4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
